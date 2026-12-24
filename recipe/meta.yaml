@@ -3,7 +3,7 @@
 
 package:
   name: r-dire
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 218316b5cb5a1620cee632c10e2e587fc3d501f1563fde57aaf7b67ff96ee52d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
